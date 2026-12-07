@@ -14,6 +14,8 @@ Upstream `v4.2.1` (commit `6aa03fc`) received an independent security audit, com
 
 This fork ships the audited code plus exactly those fixes, so they can be used today.
 
+The full audit, including the findings that remain open and how to mitigate them, is in [SECURITY-AUDIT.md](SECURITY-AUDIT.md).
+
 ## Differences from upstream `v4.2.1`
 
 | Commit | Upstream PR | Change |
